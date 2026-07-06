@@ -1,0 +1,41 @@
+# TechMart Electronics - Products Catalog
+
+## Smartphones
+### TechMart Phone Pro
+- Display: 6.7" AMOLED, 120Hz
+- Processor: TechChip A17
+- Camera: 108MP Main + 12MP Ultra Wide + 10MP Telephoto
+- Battery: 5000mAh, 65W fast charging
+- Storage: 256GB / 512GB
+- Price: $999.99 / $1,199.99
+
+### TechMart Phone Lite
+- Display: 6.1" IPS LCD, 90Hz
+- Processor: TechChip A15
+- Camera: 48MP Main + 8MP Ultra Wide
+- Battery: 4500mAh, 30W fast charging
+- Storage: 128GB / 256GB
+- Price: $499.99 / $599.99
+
+## Laptops
+### TechMart Laptop Pro 15
+- Display: 15.6" 4K OLED, Touch
+- Processor: Intel Core i7-13700H
+- Memory: 16GB DDR5
+- Storage: 512GB NVMe SSD
+- Graphics: NVIDIA RTX 4060
+- Price: $1,499.99
+
+### TechMart Laptop Air 13
+- Display: 13.3" FHD IPS
+- Processor: Intel Core i5-1335U
+- Memory: 8GB DDR5
+- Storage: 256GB NVMe SSD
+- Price: $899.99
+
+## Wearables
+### TechMart Watch Series 5 - $349.99
+- 1.9" AMOLED Always-On, HR, SpO2, GPS, ECG
+
+### TechMart Fitness Band - $49.99
+- 1.1" AMOLED, HR, SpO2, 14-day battery

@@ -1,0 +1,40 @@
+# TechMart Electronics - User Manual
+
+## Getting Started
+
+### First-Time Setup
+1. Press and hold the power button for 3 seconds
+2. Select your language and region
+3. Connect to Wi-Fi network
+4. Sign in to your TechMart account
+5. Complete the onboarding tutorial
+
+## Daily Use
+
+### Charging
+- Use only the included TechMart charger or certified third-party chargers
+- First charge: Charge to 100% before first use
+- Optimal charging: Keep battery between 20% and 80%
+
+### Updating Software
+1. Go to Settings > System > Software Update
+2. Tap "Check for Updates"
+3. Download and install available updates
+
+## Troubleshooting
+
+### Device Won't Turn On
+1. Charge for at least 30 minutes
+2. Try a forced restart (hold power + volume down for 10 seconds)
+3. Contact support if issue persists
+
+### Slow Performance
+1. Close unused background apps
+2. Clear app cache (Settings > Storage > Clear Cache)
+3. Restart the device
+
+## Support
+For additional help:
+- Online: techmart.com/support
+- Email: support@techmart.com
+- Phone: 1-800-TECHMART
